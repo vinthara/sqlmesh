@@ -6,17 +6,17 @@ gateways:
       # https://sqlmesh.readthedocs.io/en/stable/reference/configuration/#connection
       # https://sqlmesh.readthedocs.io/en/stable/integrations/engines/mysql/#connection-options
       type: mysql
-      host: 
-      user: 
-      password: 
+      host: ${MYSQL_HOST} 
+      user: ${MYSQL_USER}
+      password: ${MYSQL_PASSWORD}
       # concurrent_tasks: 4
       # register_comments: True
       # pre_ping: True
       # pretty_sql: False
       # schema_differ_overrides: 
       # catalog_type_overrides: 
-      # port: 
-      # database: 
+      port: ${MYSQL_PORT}
+      database: 
       # charset: 
       # collation: 
       # ssl_disabled: 
